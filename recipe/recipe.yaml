@@ -1,6 +1,6 @@
 context:
   name: pyearthviz3d
-  version: "0.1.4"
+  version: "0.1.5"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/changliao1025/pyearthviz3d/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: fbf6479a6776c1c7afd688921b5384705a84dad64e0e281e5b850e5c6df84caf
+  sha256: 644bd0ee5a6c71bd3aea1344b3fc690185f957d59044daefa047fbfd218c71ec
 
 build:
   noarch: python
